@@ -10,7 +10,7 @@ configuration and assignments.
 After this plugin is available in the Salesforce public marketplace, install and activate it:
 
 ```text
-/plugin marketplace add forcedotcom/sf-skills
+/plugin marketplace add divyang-kayastha/salesforce-skills
 /plugin install consumer-goods@salesforce
 /reload-plugins
 ```

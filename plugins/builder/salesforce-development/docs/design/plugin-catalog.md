@@ -398,8 +398,8 @@ default holds. Two resolvers apply it:
 
 Under `unknown`, `plugin-install` is a refusal, not an install: it creates no preview or nonce,
 starts no `claude`/`codex` subprocess, prints the manual commands for both hosts (`claude plugin
-marketplace add forcedotcom/sf-skills` then `claude plugin install <name>@salesforce`; `codex plugin
-marketplace add forcedotcom/sf-skills` then `codex plugin add <name>@salesforce`) to stdout so the
+marketplace add divyang-kayastha/salesforce-skills` then `claude plugin install <name>@salesforce`; `codex plugin
+marketplace add divyang-kayastha/salesforce-skills` then `codex plugin add <name>@salesforce`) to stdout so the
 route note's "relay the command's stdout" handoff relays them, exits 2, and records
 `plugin_install_result` reason `host_unclear`. The text tells the model to show the commands to the
 user, who runs the one for their agent, and not to retry or override the host with `SF_AGENT_CLIENT`

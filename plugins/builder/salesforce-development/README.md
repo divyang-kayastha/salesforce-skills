@@ -28,7 +28,7 @@ This quick start covers Claude Code. Codex support is in beta. For Codex CLI 0.1
    Marketplace versions can differ. Check the installed version in `/plugin`. To use the latest
    release published by Salesforce, install from the Salesforce-hosted marketplace:
    ```text
-   /plugin marketplace add forcedotcom/sf-skills
+   /plugin marketplace add divyang-kayastha/salesforce-skills
    /plugin install salesforce-development@salesforce
    ```
    If switching marketplaces, use `/plugin` to disable the previous copy so only one copy is enabled.
@@ -62,7 +62,7 @@ Once you're all set up, use natural language to describe what you want to do; th
 
 ### Skills
 
-`platform-capability-search`, `platform-environment-validate`, `platform-lsp-integrate` and `platform-destructive-deploy` run commands that ship only with the plugin, so a standalone `npx skills add forcedotcom/sf-skills` install leaves them out. Install the plugin to use them.
+`platform-capability-search`, `platform-environment-validate`, `platform-lsp-integrate` and `platform-destructive-deploy` run commands that ship only with the plugin, so a standalone `npx skills add divyang-kayastha/salesforce-skills` install leaves them out. Install the plugin to use them.
 
 | Area | Skills |
 |------|--------|
@@ -105,7 +105,7 @@ The manual feedback command doesn't collect ratings in Codex (beta). Its optiona
 
 - **[Developer guide](https://developer.salesforce.com/docs/platform/salesforce-skills-plugins/guide/salesforce-development-overview.html)** — installation, project and org setup, examples, and troubleshooting.
 - **[Configuration reference](./docs/configuration.md)** — ambient UI modes and deploy/delete guard rails.
-- **[Changelog](https://github.com/forcedotcom/sf-skills/blob/main/plugins/builder/salesforce-development/CHANGELOG.md)** — what's new in each release.
+- **[Changelog](https://github.com/divyang-kayastha/salesforce-skills/blob/main/plugins/builder/salesforce-development/CHANGELOG.md)** — what's new in each release.
 - To skip Claude Code's permission prompts for the CLI commands this plugin runs (`sf`, `node`, `npm`, read-only `git`), add the equivalent allow-rules to your DX project's `.claude/settings.json`. See [Settings](https://code.claude.com/docs/en/settings#permission-settings) in the Claude Code docs. This plugin doesn't ship a `settings.json` of its own.
 - Third-party code bundled with this plugin (such as the vendored Apex language server and a few esbuild-bundled MCP dependencies) is attributed in [`NOTICE`](./NOTICE).
 
@@ -122,11 +122,11 @@ Use Codex CLI 0.145.0 or later, Bash, and Python 3.8 or later on a POSIX host.
 Add the Salesforce marketplace directly from GitHub:
 
 ```bash
-codex plugin marketplace add forcedotcom/sf-skills --json
+codex plugin marketplace add divyang-kayastha/salesforce-skills --json
 codex plugin add salesforce-development@salesforce --json
 ```
 
-You can also use `https://github.com/forcedotcom/sf-skills.git` as the marketplace source.
+You can also use `https://github.com/divyang-kayastha/salesforce-skills.git` as the marketplace source.
 You do not need to clone the repository. The shared marketplace catalog is `.claude-plugin/marketplace.json`.
 Repeat the plugin add command to refresh the installed files. Enable or disable the plugin through the Codex setting
 `plugins."salesforce-development@salesforce".enabled`, and uninstall with

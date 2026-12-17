@@ -9,7 +9,7 @@ Version: **0.1.0**.
 Install from the Salesforce marketplace: **verify public availability before relying on this source**. After publication, the expected commands are:
 
 ```text
-/plugin marketplace add forcedotcom/sf-skills
+/plugin marketplace add divyang-kayastha/salesforce-skills
 /plugin install service-itsm@salesforce
 /reload-plugins
 ```

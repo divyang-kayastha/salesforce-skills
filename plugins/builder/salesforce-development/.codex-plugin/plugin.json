@@ -6,8 +6,8 @@
     "name": "Salesforce",
     "url": "https://github.com/forcedotcom"
   },
-  "homepage": "https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/salesforce-development",
-  "repository": "https://github.com/forcedotcom/sf-skills.git",
+  "homepage": "https://github.com/divyang-kayastha/salesforce-skills/tree/main/plugins/builder/salesforce-development",
+  "repository": "https://github.com/divyang-kayastha/salesforce-skills.git",
   "license": "Apache-2.0",
   "keywords": ["salesforce", "apex", "flow", "soql", "metadata", "deploy"],
   "skills": "./skills/",
@@ -51,7 +51,7 @@
       "Testing",
       "Deployment"
     ],
-    "websiteURL": "https://github.com/forcedotcom/sf-skills",
+    "websiteURL": "https://github.com/divyang-kayastha/salesforce-skills",
     "defaultPrompt": [
       "Create an Apex service and its test class.",
       "Generate Salesforce metadata for this feature.",

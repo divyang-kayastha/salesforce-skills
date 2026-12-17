@@ -47,7 +47,7 @@ Note on Agent Script syntax: .agent files are YAML-LIKE but use directive
 syntax (`->`, `|`, `system:`, `subagent name:`) that isn't strict YAML. This
 parser does best-effort regex-based extraction targeted at the persona-bearing
 fields the skill needs. For full Agent Script parsing, refer to the
-developing-agentforce skill in forcedotcom/sf-skills.
+developing-agentforce skill in divyang-kayastha/salesforce-skills.
 """
 
 import json

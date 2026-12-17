@@ -13,7 +13,7 @@ Version: **0.1.0**.
 Install from the Salesforce public marketplace:
 
 ```text
-/plugin marketplace add forcedotcom/sf-skills
+/plugin marketplace add divyang-kayastha/salesforce-skills
 /plugin install service-omni@salesforce
 /reload-plugins
 ```

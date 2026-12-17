@@ -103,7 +103,7 @@ auto-install the companion, so **always verify it at runtime**:
 2. If the companion is **absent**, stop and guide the user — do not try to run a drive without it:
    > Test drives build on the **salesforce-development** plugin. Install it, then re-run this command:
    > ```text
-   > /plugin marketplace add forcedotcom/sf-skills
+   > /plugin marketplace add divyang-kayastha/salesforce-skills
    > /plugin install salesforce-development@salesforce
    > ```
 3. If present, continue.

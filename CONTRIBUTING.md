@@ -19,8 +19,8 @@ To contribute, create your own copy:
 Clone your personal fork:
 
 ``` sh
-git clone https://github.com/<your-username>/sf-skills.git
-cd sf-skills
+git clone https://github.com/<your-username>/salesforce-skills.git
+cd salesforce-skills
 ```
 
 Add the original repository as the upstream remote:
@@ -88,14 +88,14 @@ Click it.
 
 Make sure GitHub is targeting the correct repositories and branches:
 
--   **Base repository:** `forcedotcom/sf-skills`
+-   **Base repository:** `divyang-kayastha/salesforce-skills`
 -   **Base branch:** `main`
 -   **Head repository:** `<your-username>/sf-skills`
 -   **Head branch:** your feature branch (`my-feature-name`)
 
 Correct configuration:
 
-    base: forcedotcom/sf-skills → main
+    base: divyang-kayastha/salesforce-skills → main
     compare: <your-username>/sf-skills → my-feature-name
 
 ------------------------------------------------------------------------

@@ -5,7 +5,7 @@
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/forcedotcom/sf-skills.git"
+    "url": "git+https://github.com/divyang-kayastha/salesforce-skills.git"
   },
   "files": [
     "skills/"

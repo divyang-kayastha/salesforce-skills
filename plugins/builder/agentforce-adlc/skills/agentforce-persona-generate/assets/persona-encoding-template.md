@@ -16,7 +16,7 @@ date: 2026-05-15
 
 ## Agent Script Encoding (.agent file)
 
-*Include this section when tool = Agent Script. Output must be valid Agent Script syntax per the schema in `forcedotcom/sf-skills/skills/developing-agentforce/`.*
+*Include this section when tool = Agent Script. Output must be valid Agent Script syntax per the schema in `divyang-kayastha/salesforce-skills/skills/developing-agentforce/`.*
 
 ### Greenfield: Starter `.agent` Skeleton
 

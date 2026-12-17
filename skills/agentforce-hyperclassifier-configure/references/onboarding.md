@@ -1,6 +1,6 @@
 # CLI discovery → ECA onboarding → OrgJWT → evaluations
 
-This workflow incorporates the [Salesforce CLI org reference](https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_org.html), [Connected App/ECA configuration skill](https://github.com/forcedotcom/sf-skills/tree/main/skills/integration-connectivity-connected-app-configure), and [Models API configuration skill](https://github.com/forcedotcom/sf-skills/tree/main/skills/platform-models-api-configure). Their guidance is incorporated here so those skills do not need to be installed. The generic Models API skill also configures an agent's own model provider; this optimizer uses bundled HTTP clients and does not change Claude Code, Codex or OpenCode provider settings.
+This workflow incorporates the [Salesforce CLI org reference](https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_org.html), [Connected App/ECA configuration skill](https://github.com/divyang-kayastha/salesforce-skills/tree/main/skills/integration-connectivity-connected-app-configure), and [Models API configuration skill](https://github.com/divyang-kayastha/salesforce-skills/tree/main/skills/platform-models-api-configure). Their guidance is incorporated here so those skills do not need to be installed. The generic Models API skill also configures an agent's own model provider; this optimizer uses bundled HTTP clients and does not change Claude Code, Codex or OpenCode provider settings.
 
 ## Discover the org and its ECA
 

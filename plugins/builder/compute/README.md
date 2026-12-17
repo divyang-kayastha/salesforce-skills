@@ -7,7 +7,7 @@ Eight skills for working with Salesforce Compute apps using the `sf compute` CLI
 Once Compute is available in the Salesforce public marketplace, install and activate it:
 
 ```text
-/plugin marketplace add forcedotcom/sf-skills
+/plugin marketplace add divyang-kayastha/salesforce-skills
 /plugin install compute@salesforce
 ```
 

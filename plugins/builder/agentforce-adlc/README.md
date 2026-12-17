@@ -58,7 +58,7 @@ Each skill can be invoked independently. Run `/agentforce-test` on an existing a
 In Claude Code, install the plugin from the Salesforce-hosted marketplace:
 
 ```text
-/plugin marketplace add forcedotcom/sf-skills
+/plugin marketplace add divyang-kayastha/salesforce-skills
 /plugin install agentforce-adlc@salesforce
 ```
 

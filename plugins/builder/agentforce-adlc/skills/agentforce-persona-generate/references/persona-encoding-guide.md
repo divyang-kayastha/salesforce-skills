@@ -11,7 +11,7 @@ How to encode a persona document into Agentforce. This guide covers the encoding
 
 ## Terminology note: "Subagent" is the new "Topic"
 
-Salesforce has adopted **`subagent`** as the canonical term in `.agent` file syntax (per `forcedotcom/sf-skills/skills/developing-agentforce/`). This guide uses `subagent` for Agent Script discussion. **Agentforce Builder UI still uses "Topic"** — when this guide references Builder's "Topic Instructions" field or "Topic"-named UI elements, that's the Builder term for the same concept. Agent Script's `subagent` block and Builder's "Topic" are interchangeable in encoding semantics; only the UI label differs.
+Salesforce has adopted **`subagent`** as the canonical term in `.agent` file syntax (per `divyang-kayastha/salesforce-skills/skills/developing-agentforce/`). This guide uses `subagent` for Agent Script discussion. **Agentforce Builder UI still uses "Topic"** — when this guide references Builder's "Topic Instructions" field or "Topic"-named UI elements, that's the Builder term for the same concept. Agent Script's `subagent` block and Builder's "Topic" are interchangeable in encoding semantics; only the UI label differs.
 
 When this guide says **"per-subagent"** in an Agent Script context, it's referring to a `subagent` block. When it says **"Topic Instructions"** in a Builder context, it's the field where the same content goes.
 
@@ -33,7 +33,7 @@ The skill produces encoding output for two scenarios:
 
 ## Schema authority
 
-The canonical Agent Script schema lives in [`forcedotcom/sf-skills/skills/developing-agentforce/`](https://github.com/forcedotcom/sf-skills/tree/main/skills/developing-agentforce). When in doubt about a top-level block, an action property, or an indentation rule, defer to that skill. This guide focuses on persona-bearing fields and how the persona document maps into them — not on the full Agent Script grammar.
+The canonical Agent Script schema lives in [`divyang-kayastha/salesforce-skills/skills/developing-agentforce/`](https://github.com/divyang-kayastha/salesforce-skills/tree/main/skills/developing-agentforce). When in doubt about a top-level block, an action property, or an indentation rule, defer to that skill. This guide focuses on persona-bearing fields and how the persona document maps into them — not on the full Agent Script grammar.
 
 Quick reference (see `developing-agentforce` for full detail):
 - **Top-level block order is mandatory:** `system` → `config` → `variables` → `connection` → `knowledge` → `language` → `start_agent` → `subagent`.

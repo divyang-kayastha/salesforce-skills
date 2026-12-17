@@ -21,7 +21,7 @@ to do the build.
      from the same marketplace — Claude Code may still let you install this plugin alone, so do
      not skip the foundation install:
      ```text
-     /plugin marketplace add forcedotcom/sf-skills
+     /plugin marketplace add divyang-kayastha/salesforce-skills
      /plugin install salesforce-development@salesforce
      ```
 

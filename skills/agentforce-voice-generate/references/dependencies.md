@@ -9,7 +9,7 @@ The audit and the rewrite both depend on knowing what `.agent` syntax compiles. 
 It ships in the same collection as this skill. Install both with:
 
 ```bash
-npx skills add forcedotcom/sf-skills
+npx skills add divyang-kayastha/salesforce-skills
 ```
 
 ### The gate
@@ -51,7 +51,7 @@ This skill needs `agentforce-generate` to build, migrate or optimize an agent,
 and I couldn't find it next to this skill or under `.agents/skills/` or
 `.claude/skills/`. Install it with:
 
-    npx skills add forcedotcom/sf-skills
+    npx skills add divyang-kayastha/salesforce-skills
 
 Then ask me again.
 ```

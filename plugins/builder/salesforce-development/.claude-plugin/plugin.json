@@ -3,10 +3,10 @@
   "displayName": "Salesforce Development",
   "version": "2.11.0",
   "description": "Build Salesforce apps and agents using these core building blocks: metadata, Apex, deploy/retrieve, security, reporting, and generated installed-versus-available capability discovery.",
-  "author": { "name": "Salesforce", "url": "https://github.com/forcedotcom/sf-skills" },
+  "author": { "name": "Salesforce", "url": "https://github.com/divyang-kayastha/salesforce-skills" },
   "license": "Apache-2.0",
-  "homepage": "https://github.com/forcedotcom/sf-skills/tree/main/plugins/builder/salesforce-development",
-  "repository": "https://github.com/forcedotcom/sf-skills.git",
+  "homepage": "https://github.com/divyang-kayastha/salesforce-skills/tree/main/plugins/builder/salesforce-development",
+  "repository": "https://github.com/divyang-kayastha/salesforce-skills.git",
   "keywords": ["salesforce", "apex", "flow", "soql", "metadata", "deploy"],
   "dependencies": [],
   "userConfig": {

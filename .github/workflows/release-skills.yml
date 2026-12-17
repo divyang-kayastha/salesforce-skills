@@ -18,6 +18,9 @@ permissions:
 
 jobs:
   release:
+    # Publishing to npm and GitHub Releases needs the upstream project's secrets,
+    # so this copy does not run releases.
+    if: github.repository == 'forcedotcom/sf-skills'
     runs-on: ubuntu-latest
     outputs:
       skipped: ${{ steps.changelog.outputs.skipped }}

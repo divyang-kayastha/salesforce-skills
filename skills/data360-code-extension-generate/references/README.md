@@ -34,8 +34,8 @@ The skill is a folder with `SKILL.md`, `references/` and `scripts/`. Copy or sym
 | Gemini CLI, Cursor, Copilot, others | That tool's skills or rules folder. Otherwise, reference `SKILL.md` from your project's `AGENTS.md` or rules file |
 
 ```bash
-git clone --depth 1 https://github.com/forcedotcom/sf-skills.git ~/sf-skills
-ln -s ~/sf-skills/skills/data360-code-extension-generate <your-agent-skills-dir>/data360-code-extension-generate
+git clone --depth 1 https://github.com/divyang-kayastha/salesforce-skills.git ~/salesforce-skills
+ln -s ~/salesforce-skills/skills/data360-code-extension-generate <your-agent-skills-dir>/data360-code-extension-generate
 ```
 
 ## Example prompts

@@ -15816,9 +15816,9 @@ _PLUGIN_INSTALL_MAX_STREAM_BYTES = 4000
 # Every catalog entry is local (`./plugins/builder/<name>` or, per the
 # W-24078663 gap noted on _plugin_install_is_same_marketplace, some other
 # in-repo relative path). They all live in this repo's own "salesforce"
-# marketplace, published at `forcedotcom/sf-skills`.
+# marketplace, published at `divyang-kayastha/salesforce-skills`.
 _SALESFORCE_MARKETPLACE_NAME = "salesforce"
-_SALESFORCE_MARKETPLACE_REPO = "forcedotcom/sf-skills"
+_SALESFORCE_MARKETPLACE_REPO = "divyang-kayastha/salesforce-skills"
 
 
 def _plugin_install_subprocess_env(env) -> dict:
@@ -15979,7 +15979,7 @@ def _ensure_salesforce_marketplace_registered(env, client: str = "claude") -> No
       installed through the marketplace/install-tracking system -- so add the
       local checkout as the marketplace.
     * Installed copy: salesforce-development is distributed through Claude
-      Code's official marketplace (which sources it from forcedotcom/sf-skills),
+      Code's official marketplace (which sources it from divyang-kayastha/salesforce-skills),
       NOT through the "salesforce" marketplace. So an installed copy does NOT
       imply "salesforce" is already registered -- it usually is not -- and the
       install step would otherwise fail with an opaque exit=1

@@ -8,7 +8,7 @@ institutional hierarchies, and the packaged Student Recruitment Agent.
 Once Education Cloud is available in the Salesforce public marketplace, install and activate it:
 
 ```text
-/plugin marketplace add forcedotcom/sf-skills
+/plugin marketplace add divyang-kayastha/salesforce-skills
 /plugin install education-cloud@salesforce
 /reload-plugins
 ```
